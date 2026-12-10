@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+<title id="title">Simple process flowchart starter</title><desc id="desc">A placeholder process flow from start to action to result. Replace this diagram with the student's own flowchart.</desc>
+<rect width="800" height="450" rx="24" fill="#f2f5fb"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="24" fill="#203d7b" stroke="#3157a4" stroke-width="3">
+<rect x="300" y="35" width="200" height="65" rx="32" fill="#fff"/><text x="400" y="76" stroke="none">START</text>
+<path d="M400 100v55" fill="none"/><path d="M390 145l10 12 10-12" fill="none"/>
+<rect x="260" y="160" width="280" height="75" rx="14" fill="#fff"/><text x="400" y="205" stroke="none">YOUR PROCESS</text>
+<path d="M400 235v55" fill="none"/><path d="M390 280l10 12 10-12" fill="none"/>
+<rect x="300" y="300" width="200" height="65" rx="32" fill="#fff"/><text x="400" y="341" stroke="none">RESULT</text>
+</g><text x="400" y="410" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#5b6578">PLACEHOLDER — replace with your own flowchart</text></svg>
