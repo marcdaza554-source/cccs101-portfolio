@@ -1,10 +1,10 @@
 # CCCS 101 E-Portfolio
 
-**Student:** [Your full name]  
-**Section:** [Your section]  
-**Program:** [Your program]  
-**GitHub repository:** https://github.com/[your-username]/cccs101-portfolio  
-**Live site:** https://[your-username].github.io/cccs101-portfolio/
+**Student:** Marc James Daza  
+**Section:** 1B
+**Program:** Bachelor of Science in Computer Science 
+**GitHub repository:** https://github.com/marcdaza554-source/cccs101-portfolio.git 
+**Live site:** https://marcdaza554-source.github.io/cccs101-portfolio/
 
 ## Pages
 - `index.html` — Home
@@ -17,5 +17,3 @@
 ## Run locally
 Open this folder in Visual Studio Code and use the Live Server extension, or open `index.html` in a browser.
 
-## Before submission
-Replace all `[bracketed prompts]`, add your own artifact evidence and images, write your own reflections, verify research sources, run all validators and responsive/accessibility tests, complete peer review, publish with GitHub Pages, and record your own demonstration video.
