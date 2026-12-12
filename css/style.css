@@ -43,7 +43,7 @@ h4 { margin-bottom: .3rem; }
 .button-quiet { color: var(--color-primary); background: #e8eefb; }
 .page-intro { padding: 2rem 0 1.5rem; }
 .section { margin-top: 3.5rem; }
-.section-heading { margin-bottom: 1.2rem; }
+.section-heading { margin-bottom: 1.5rem; }
 .card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
 .card, .callout { min-width: 0; padding: 1.4rem; border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-surface); box-shadow: var(--shadow); }
 .card-number { color: var(--color-primary); font-weight: 900; }
